@@ -1,0 +1,5 @@
+para hacer el envio de los cambios 
+a git se debe de realizar 
+git add cambios
+git commit -m"mensaje"
+git push origin main
